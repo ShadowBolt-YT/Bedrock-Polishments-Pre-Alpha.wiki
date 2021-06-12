@@ -1,8 +1,8 @@
 Welcome to the Bedrock-Polishments-Pre-Alpha wiki!
 
-Bedrock Polishments is a Minecraft Bedrock Resource Pack about fixing every parity issues with console edition to be able to build everything you can imagine!
+This pack was created to make the PSP, Normal and Bedrock versions closer together. This proccess in some cases is also known as **parity**.
 
-The addon is currently in a very early pre alpha state and _not_ ready for release.
+The addon is currently in a pre release state and still _not_ ready for release.
 
 Features:
 * Game colors and Rendering.
@@ -10,6 +10,6 @@ Features:
 * Water colors.
 * Game textures now match Java Edition. Excluding _Entites and Mobs_.
 * New Vignette.
-* Plastic Pack.
+* Programmer Art Pack.
 * Panorama.
 * Tooltips resource pack.
