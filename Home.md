@@ -1,8 +1,6 @@
 Welcome to the Bedrock-Polishments-Pre-Alpha wiki!
 
-This pack is intended to make the PSP, Normal and Bedrock versions closer together. This proccess in some cases is also known as **parity**.
-
-The addon is currently in a pre release state and still _not_ ready for release.
+I do whatever I want with this pack, whenever I want, and you might not like some changes
 
 Features:
 * Game colors and Rendering.
